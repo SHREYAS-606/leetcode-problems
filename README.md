@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0522-longest-uncommon-subsequence-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0537-complex-number-multiplication](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0537-complex-number-multiplication) |
 | [0541-reverse-string-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0541-reverse-string-ii) |
+| [0551-student-attendance-record-i](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0692-top-k-frequent-words) |
