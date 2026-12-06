@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0187-repeated-dna-sequences) |
+| [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
 | [0318-maximum-product-of-word-lengths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0318-maximum-product-of-word-lengths) |
 | [0392-is-subsequence](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0409-longest-palindrome) |
@@ -779,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0078-subsets](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
 ## Linked List
 |  |
 | ------- |
@@ -872,4 +874,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0496-next-greater-element-i) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
