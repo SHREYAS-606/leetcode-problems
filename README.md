@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2284-sender-with-largest-word-count](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2284-sender-with-largest-word-count) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2315-count-asterisks](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1927-sum-game) |
 | [2007-find-original-array-from-doubled-array](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2007-find-original-array-from-doubled-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [3693-climbing-stairs-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Stack
@@ -706,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0397-integer-replacement](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0509-fibonacci-number) |
+| [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 ## Matrix
 |  |
 | ------- |
