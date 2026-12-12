@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3803-count-residue-prefixes](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3803-count-residue-prefixes) |
 | [3843-first-element-with-unique-frequency](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3866-first-unique-even-element) |
 ## String
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3707-equal-score-substrings](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3707-equal-score-substrings) |
+| [3803-count-residue-prefixes](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3803-count-residue-prefixes) |
 | [3813-vowel-consonant-score](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3813-vowel-consonant-score) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3856-trim-trailing-vowels](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3856-trim-trailing-vowels) |
