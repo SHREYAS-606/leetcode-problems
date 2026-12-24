@@ -489,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2311-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/SHREYAS-606/leetcode-problems/tree/master/2311-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [3693-climbing-stairs-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
@@ -581,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0836-rectangle-overlap) |
+| [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -826,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
 | [1927-sum-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1927-sum-game) |
 ## Backtracking
 |  |
@@ -950,4 +953,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
