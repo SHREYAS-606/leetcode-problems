@@ -570,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -945,4 +946,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0437-path-sum-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
