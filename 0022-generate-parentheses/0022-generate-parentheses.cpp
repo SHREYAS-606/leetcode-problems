@@ -1,22 +1,32 @@
 class Solution {
 public:
-    void backtrack(int n,string st,int count,vector<string>& arr){
-        if(count<0 || st.size()>2*n){
+  void backtrack(int n, int open, int close,
+                   string &st, vector<string>& ans) {
+
+        if(st.size() == 2*n) {
+            ans.push_back(st);
             return;
         }
-        if(st.size()==2*n && count==0){
-           arr.push_back(st);
-           return;
+
+        if(open < n) {
+            st.push_back('(');
+            backtrack(n, open+1, close, st, ans);
+            st.pop_back();
         }
-        backtrack(n,st+'(',count+1,arr);
-        backtrack(n,st+')',count-1,arr);
 
-
+        if(close < open) {
+            st.push_back(')');
+            backtrack(n, open, close+1, st, ans);
+            st.pop_back();
+        }
     }
-    vector<string> generateParenthesis(int n) {
-       vector<string> ans;
-       backtrack(n,"",0,ans);
-       return ans;
 
+    vector<string> generateParenthesis(int n) {
+        vector<string> ans;
+        string st;
+
+        backtrack(n, 0, 0, st, ans);
+
+        return ans;
     }
 };
