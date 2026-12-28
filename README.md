@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0454-4sum-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0454-4sum-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0500-keyboard-row) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -516,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0313-super-ugly-number) |
 | [0392-is-subsequence](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0397-integer-replacement) |
+| [0494-target-sum](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1025-divisor-game) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/SHREYAS-606/leetcode-problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -877,6 +879,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0494-target-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -1011,4 +1014,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0973-k-closest-points-to-origin) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SHREYAS-606/leetcode-problems/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
