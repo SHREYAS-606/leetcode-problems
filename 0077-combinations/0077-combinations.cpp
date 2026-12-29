@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void backtrack(int k,int len,vector<int> temp,vector<vector<int>>& ans,int n){
+    void backtrack(int k,int len,vector<int>& temp,vector<vector<int>>& ans,int n){
         if(temp.size()==len){
             ans.push_back(temp);
             return;
